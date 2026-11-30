@@ -1,0 +1,5 @@
+PATCH VERSION: endpoint proxy routes added to worker.js for /api/otp/services, /api/otp/countries, /api/otp/operators, /api/otp/order, /api/otp/status/:id, /api/deposit and /api/deposit/status/:id.
+
+IMPORTANT: This ZIP does NOT yet implement wallet balance crediting, deposit history storage, automatic payment polling/credit, or wire the disabled dashboard form controls. Deposit creation/status routes proxy provider responses only. Do not treat a paid status as credited balance until a secure ledger and polling/webhook are implemented.
+
+Configure Worker Variables: JWT_SECRET (>=32 chars), ASCNOTP_API_URL=https://ascnotp.com, ASCNOTP_API_KEY. Never put secrets in frontend files.
